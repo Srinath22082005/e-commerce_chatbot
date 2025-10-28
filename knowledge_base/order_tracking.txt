@@ -1,0 +1,128 @@
+ORDER TRACKING GUIDE
+
+=== How to Track Your Order ===
+
+There are three ways to track your order:
+
+Method 1: Through Your Account
+1. Log into your account at our website
+2. Click on "Order History"
+3. Find your order and click "Track Order"
+4. View real-time tracking updates
+
+Method 2: Email Tracking Link
+1. Check your email for the shipping confirmation
+2. Click the tracking link in the email
+3. You'll be redirected to the carrier's tracking page
+
+Method 3: Manual Tracking
+1. Copy your tracking number from the shipping confirmation email
+2. Visit the carrier's website (UPS, FedEx, USPS)
+3. Paste your tracking number in the tracking tool
+
+=== Understanding Tracking Statuses ===
+
+Order Placed: We've received your order and payment has been confirmed.
+
+Processing: Your order is being prepared for shipment. Items are being picked, packed, and labeled.
+
+Shipped: Your order has left our warehouse and is on its way to you. You should have received a tracking number.
+
+In Transit: Your package is moving through the carrier's network to your address.
+
+Out for Delivery: Your package is on a delivery truck and will arrive today.
+
+Delivered: Your package has been delivered to the address provided.
+
+Delivery Attempted: The carrier attempted delivery but was unsuccessful (no one home, signature required, etc.).
+
+Exception/Delay: There's an issue causing a delay (weather, address problem, etc.).
+
+Returned to Sender: The package couldn't be delivered and is being returned to us.
+
+=== Tracking Number Not Working ===
+
+If your tracking number isn't working:
+- Wait 24-48 hours after receiving the shipping confirmation. It takes time for carriers to scan packages into their systems.
+- Check that you copied the entire tracking number correctly.
+- Make sure you're using the correct carrier's website (check your shipping confirmation for the carrier name).
+- Contact us if the tracking still doesn't work after 48 hours.
+
+=== Estimated Delivery Dates ===
+
+The estimated delivery date is calculated from:
+- Order processing time (1-2 business days)
+- Shipping method selected
+- Your location
+- Current carrier volume
+
+These are estimates only. Actual delivery may vary due to:
+- Weather conditions
+- Carrier delays
+- High volume periods (holidays)
+- Address issues
+
+=== Multiple Packages ===
+
+If your order contains multiple items, they may ship in separate packages. Each package will have its own tracking number. Check your email for multiple shipping confirmations.
+
+=== International Tracking ===
+
+International shipments may have limited tracking information until they clear customs in your country. This is normal and doesn't indicate a problem with your order.
+
+Tracking typically shows:
+- Departed from US warehouse
+- In transit to destination country
+- Arrived in destination country
+- Customs clearance
+- Out for delivery
+
+Customs clearance can take several days to weeks depending on your country.
+
+=== Tracking Shows Delivered But I Didn't Receive It ===
+
+If tracking shows delivered but you don't have your package:
+1. Check with household members or neighbors
+2. Look around your property (porches, side doors, garages)
+3. Contact your building management if you live in an apartment
+4. Wait 24 hours - sometimes carriers mark packages as delivered before the actual delivery
+5. Contact us if you still can't locate the package after 24 hours
+
+We'll file a claim with the carrier and send a replacement or issue a refund.
+
+=== Package Tracking Shows Exception ===
+
+Common reasons for exceptions:
+- Incorrect or incomplete address
+- Business closed (for business deliveries)
+- Weather delay
+- Animal interference
+- Damaged label
+
+What to do:
+- Check the exception details on the carrier's website
+- If it's an address issue, contact us immediately to correct it
+- For other exceptions, the carrier will usually make another delivery attempt
+- Contact us if the exception persists for more than 3 days
+
+=== Changing Delivery Instructions ===
+
+Once a package is shipped, you can:
+- Hold the package at a carrier facility for pickup
+- Request redelivery for a specific date
+- Add delivery instructions (leave at door, with neighbor, etc.)
+
+To change delivery instructions:
+1. Use the tracking number on the carrier's website
+2. Sign up for the carrier's delivery management service (free)
+3. Select your preferred delivery options
+
+Note: Not all carriers offer these options, and some may require verification.
+
+=== Tracking Updates Are Slow ===
+
+If your tracking hasn't updated in several days:
+- This is common during long-distance shipments
+- Packages may not be scanned at every facility
+- International shipments may have minimal updates during transit
+- Contact us if there are no updates for 5+ business days domestically or 10+ days internationally
